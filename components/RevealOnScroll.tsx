@@ -4,9 +4,10 @@ interface RevealProps {
   children: React.ReactNode;
   width?: "fit-content" | "100%";
   delay?: number;
+  className?: string;
 }
 
-export const RevealOnScroll: React.FC<RevealProps> = ({ children, width = "fit-content", delay = 0 }) => {
+export const RevealOnScroll: React.FC<RevealProps> = ({ children, width = "fit-content", delay = 0, className = "" }) => {
   const ref = useRef<HTMLDivElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
@@ -35,7 +36,7 @@ export const RevealOnScroll: React.FC<RevealProps> = ({ children, width = "fit-c
       ref={ref} 
       className={`transition-all duration-1000 ease-out transform ${
         isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
-      }`}
+      } ${className}`}
       style={{ width, transitionDelay: `${delay}ms` }}
     >
       {children}

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ExternalLink, Github, X, PlayCircle, ClipboardList } from 'lucide-react';
+import { ExternalLink, X, PlayCircle, ClipboardList } from 'lucide-react';
 import { RevealOnScroll } from './RevealOnScroll';
 import { Project } from '../types';
 
@@ -10,82 +10,82 @@ interface ProjectsProps {
 const projects: Project[] = [
   {
     id: 1,
-    title: "Laravel & React Enterprise Dashboard",
-    description: "A full-stack admin panel connecting a React frontend to a robust Laravel API backend.",
-    fullDescription: "This project demonstrates my expertise in the React + Laravel stack. It is a Single Page Application (SPA) where React handles the UI and communicates with a Laravel backend via RESTful APIs. Key features include JWT/Sanctum authentication, role-based access control (RBAC), and complex Eloquent relationships for data reporting.",
+    title: "React & Laravel Dashboard",
+    description: "A practice dashboard I made to learn how to connect React with a Laravel backend.",
+    fullDescription: "I built this project to practice Full Stack development using the TALL/MERN stack concepts. It uses React for the user interface and communicates with a Laravel API. I learned how to fetch data from a database and display it in tables and charts. It features basic data viewing and simple management logic.",
     tags: ["Laravel", "React", "MySQL", "PHP", "Tailwind"],
     imageUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
     link: "#demo-dashboard",
     githubLink: "#",
     features: [
-        "Laravel Sanctum Authentication",
-        "RESTful API Development",
-        "MySQL Database with Eloquent ORM",
-        "Real-time React Data Visualization"
+        "Basic Authentication Setup",
+        "Fetching data from API",
+        "Displaying data in tables",
+        "Simple Admin Layout"
     ]
   },
   {
     id: 2,
-    title: "Task Management System",
-    description: "A productivity web application for managing daily tasks with categorization and progress tracking.",
-    fullDescription: "A clean, functional To-Do application that goes beyond the basics. It allows users to categorize tasks, mark them as complete, and track overall progress. The state is managed locally in React, demonstrating solid fundamentals in CRUD operations and state management without external libraries.",
-    tags: ["React", "TypeScript", "Productivity"],
+    title: "Simple To-Do App",
+    description: "A simple app to list down daily tasks and track what needs to be done.",
+    fullDescription: "This is a classic beginner project I built to practice React state management. You can add new tasks, cross them out when they are finished, and delete them from the list. It really helped me understand how to handle forms, arrays, and props in React without making things too complicated.",
+    tags: ["React", "TypeScript", "Basics"],
     imageUrl: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=80",
     link: "#demo-tasks",
     githubLink: "#",
     features: [
-        "Create, Read, Update, Delete (CRUD) Tasks",
-        "Progress Calculation logic",
-        "Category tagging system",
-        "Clean, distraction-free UI"
+        "Add and Delete Tasks",
+        "Mark tasks as done",
+        "Filter by category",
+        "Clean and simple design"
     ]
   },
   {
     id: 3,
-    title: "Weather Forecast Site",
-    description: "A real-time weather checking interface that adapts its visual theme based on weather conditions.",
-    fullDescription: "This application simulates a connection to a weather API to retrieve and display current conditions. The standout feature is the dynamic background system that changes gradients and animations to reflect whether it's sunny, rainy, or cloudy, providing an immersive user experience.",
-    tags: ["React", "API Integration", "UI Design"],
+    title: "Weather Widget",
+    description: "A small tool that checks the weather for a specific city.",
+    fullDescription: "I made this to practice working with APIs and conditional rendering. You can type in a city name, and it simulates fetching weather data to show if it's sunny, rainy, or cloudy. The background color also changes depending on the weather condition, which was fun to implement.",
+    tags: ["React", "API Practice", "CSS"],
     imageUrl: "https://images.unsplash.com/photo-1592210454359-9043f067919b?auto=format&fit=crop&w=800&q=80",
     link: "#demo-weather",
     githubLink: "#",
     features: [
-        "Dynamic Background Gradients",
-        "Simulated Async Data Fetching",
-        "Responsive Card Design",
-        "Interactive Search Field"
+        "Dynamic Background Colors",
+        "Simulated Data Fetching",
+        "Search functionality",
+        "Responsive Card"
     ]
   },
   {
     id: 4,
-    title: "StyleStore E-Commerce",
-    description: "A complete responsive e-commerce storefront with product filtering, cart management, and a modern checkout UI.",
-    fullDescription: "Built to demonstrate a solid understanding of modern e-commerce patterns suitable for a junior-level role. Key features include a responsive product grid, dynamic category filtering, a persistent shopping cart with quantity management, and a clean, distraction-free checkout flow. The UI is designed with a focus on conversion and user experience, utilizing a mobile-first approach.",
+    title: "Mini Online Store",
+    description: "A practice e-commerce site where you can browse items and add them to a cart.",
+    fullDescription: "This was a project to practice building a slightly larger app. It's a mock online clothing store where users can filter products by category (like 'Shoes' or 'Bags') and add items to a shopping cart. I learned a lot about managing state across different components (like updating the cart count in the navbar).",
     tags: ["React", "TypeScript", "Tailwind CSS"],
-    imageUrl: "https://images.unsplash.com/photo-1472851294608-415170d4637a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    imageUrl: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80",
     link: "#demo-ecommerce",
     githubLink: "#",
     features: [
-        "Dynamic Product Filtering by Category",
-        "Real-time Shopping Cart State Management",
-        "Responsive Grid Layout with Mobile Optimization",
-        "Modern Slide-over Cart Interface"
+        "Filter products by category",
+        "Add to Cart functionality",
+        "Responsive Grid Layout",
+        "Slide-out Cart view"
     ]
   },
   {
     id: 5,
-    title: "E-Commerce QA Case Study",
-    description: "A detailed quality assurance report documenting the testing process of the StyleStore application.",
-    fullDescription: "This case study demonstrates my QA/Testing capabilities alongside my development skills. It documents a manual testing cycle for the StyleStore E-Commerce application, including a formal Test Plan, structured Test Cases with expected vs. actual results, and professional Bug Reports with Root Cause Analysis (RCA).",
-    tags: ["QA Testing", "Manual Testing", "Bug Reporting", "Test Cases"],
+    title: "Manual Testing Practice",
+    description: "Documenting how I tested my e-commerce project for bugs.",
+    fullDescription: "Since I also have experience in Quality Assurance (QA), I created a simple test plan for my e-commerce project. I listed down test cases (like 'What happens if I leave the email blank?') and documented the expected results versus what actually happened. It shows my process for finding and reporting bugs.",
+    tags: ["QA Testing", "Manual Testing", "Bug Reporting"],
     imageUrl: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80",
     link: "#demo-qa-case-study",
     githubLink: "#",
     features: [
-        "Comprehensive Test Plan & Scope",
-        "Test Case Documentation (Pass/Fail)",
-        "Jira-style Bug Reporting",
-        "Root Cause Analysis & Fix Proposals"
+        "Basic Test Plan",
+        "Writing Test Cases",
+        "Bug Reporting format",
+        "Root Cause Analysis"
     ]
   }
 ];
@@ -111,18 +111,18 @@ const Projects: React.FC<ProjectsProps> = ({ onViewProject }) => {
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Featured Projects</h2>
             <div className="w-20 h-1 bg-gradient-to-r from-primary to-secondary mx-auto rounded-full"></div>
-            <p className="mt-4 text-gray-400">Development & Quality Assurance Work</p>
+            <p className="mt-4 text-gray-400">My practice projects in Development & QA</p>
           </div>
         </RevealOnScroll>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {projects.map((project, index) => (
-            <RevealOnScroll key={project.id} delay={index * 150}>
+            <RevealOnScroll key={project.id} delay={index * 150} className="h-full">
               <div 
                 onClick={() => setSelectedProject(project)}
                 className="group bg-surface rounded-xl overflow-hidden border border-gray-700 hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_30px_rgba(56,189,248,0.15)] h-full flex flex-col cursor-pointer hover:-translate-y-2"
               >
-                <div className="relative overflow-hidden h-56">
+                <div className="relative overflow-hidden h-56 shrink-0">
                   {/* Overlay fades out on hover */}
                   <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors duration-500 z-10"></div>
                   {/* Image zooms in slightly and smoothly */}
@@ -132,7 +132,7 @@ const Projects: React.FC<ProjectsProps> = ({ onViewProject }) => {
                     className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
                   />
                   <div className="absolute top-4 right-4 z-20 bg-black/60 backdrop-blur-md px-3 py-1 rounded-full text-xs font-medium text-white border border-white/10">
-                      {project.tags.includes("QA Testing") ? "Case Study" : (project.tags.includes("Laravel") ? "Full Stack" : "Web App")}
+                      {project.tags.includes("QA Testing") ? "Case Study" : "Personal Project"}
                   </div>
                 </div>
                 
@@ -228,7 +228,7 @@ const Projects: React.FC<ProjectsProps> = ({ onViewProject }) => {
                     <div className="flex flex-col sm:flex-row gap-4 pt-4 mt-6 border-t border-gray-700/50">
                         <button 
                             onClick={() => handleDemoClick(selectedProject.link)}
-                            className="flex-1 bg-gradient-to-r from-primary to-blue-500 hover:from-blue-400 hover:to-blue-600 text-white font-bold py-3.5 px-6 rounded-xl flex items-center justify-center transition-all hover:scale-[1.02] hover:shadow-[0_0_20px_rgba(56,189,248,0.3)] cursor-pointer"
+                            className="w-full bg-gradient-to-r from-primary to-blue-500 hover:from-blue-400 hover:to-blue-600 text-white font-bold py-3.5 px-6 rounded-xl flex items-center justify-center transition-all hover:scale-[1.02] hover:shadow-[0_0_20px_rgba(56,189,248,0.3)] cursor-pointer"
                         >
                             {selectedProject.tags.includes("QA Testing") ? (
                                 <><ClipboardList className="w-5 h-5 mr-2" /> View Case Study</>
@@ -236,14 +236,6 @@ const Projects: React.FC<ProjectsProps> = ({ onViewProject }) => {
                                 <><PlayCircle className="w-5 h-5 mr-2" /> Live Demo</>
                             )}
                         </button>
-                        <a 
-                            href={selectedProject.githubLink || "#"} 
-                            target="_blank" 
-                            rel="noopener noreferrer"
-                            className="flex-1 bg-surface border border-gray-600 hover:border-gray-400 text-white font-medium py-3.5 px-6 rounded-xl flex items-center justify-center transition-all hover:bg-white/5"
-                        >
-                            <Github className="w-5 h-5 mr-2" /> View Code
-                        </a>
                     </div>
                 </div>
             </div>

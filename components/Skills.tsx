@@ -2,13 +2,13 @@ import React from 'react';
 import { RevealOnScroll } from './RevealOnScroll';
 
 const skills = [
-  { name: "React / React.js", level: 90, color: "bg-blue-400" },
+  { name: "React / React.js", level: 65, color: "bg-blue-400" },
   { name: "Laravel (PHP)", level: 85, color: "bg-red-600" },
-  { name: "MySQL / Database", level: 85, color: "bg-orange-400" },
-  { name: "RESTful APIs", level: 90, color: "bg-green-500" },
+  { name: "MySQL / Database", level: 50, color: "bg-orange-400" },
+  { name: "RESTful APIs", level: 50, color: "bg-green-500" },
   { name: "TypeScript", level: 80, color: "bg-blue-600" },
   { name: "Tailwind CSS", level: 95, color: "bg-cyan-400" },
-  { name: "JavaScript (ES6+)", level: 90, color: "bg-yellow-400" },
+  { name: "JavaScript (ES6+)", level: 80, color: "bg-yellow-400" },
   { name: "Git/GitHub", level: 85, color: "bg-slate-500" }
 ];
 
