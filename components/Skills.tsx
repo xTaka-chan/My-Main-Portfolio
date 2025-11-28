@@ -47,7 +47,7 @@ const Skills: React.FC = () => {
 
         <RevealOnScroll delay={600}>
           <div className="mt-16 flex flex-wrap justify-center gap-4">
-             {["VS Code", "Postman", "Composer", "XAMPP", "Docker", "Jira", "Figma"].map((tool) => (
+             {["VS Code", "Postman", "Composer", "XAMPP", "Jira", "Figma"].map((tool) => (
                <span key={tool} className="px-4 py-2 bg-surface border border-gray-700 rounded-lg text-gray-400 text-sm hover:text-white hover:border-primary transition-colors cursor-default">
                  {tool}
                </span>
